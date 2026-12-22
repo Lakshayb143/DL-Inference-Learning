@@ -6,6 +6,8 @@
 
 [Code](1.Pytorch/My-code/ch3-tensors/)
 
+Inference labs (predict, then measure) live in [lethe](https://github.com/Lakshayb143/lethe).
+
 ## Run
 
 Python 3.12; PyTorch 2.14.0. From the repository root:
